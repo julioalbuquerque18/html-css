@@ -1,0 +1,39 @@
+body{
+    background-color: rgb(187, 231, 216);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: rgb(3, 146, 46);
+}
+
+h2{
+    color: rgb(41, 109, 86);
+}
+
+/*
+    id = #      (só pode um elemento)
+    class = .   (pode vários elementos)
+*/
+
+h1#principal{
+    text-align: center;
+    background-color:rgb(3, 146, 46);
+    color: white;
+}
+
+.basico{
+    color: rgb(18, 18, 151);
+}
+
+.intermediario{
+    color: rgb(185, 169, 21);
+}
+
+.avançado{
+    color: rgb(175, 18, 18);
+}
+
+.destaque{
+    background-color:rgb(231, 231, 179);
+}

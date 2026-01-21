@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Caixas</title>
+    <style>
+        h1{
+            background-color: lightgray;
+            height: 300px;
+            width: 300px;
+            
+            border: 10px solid darkslategray;
+            
+            padding: 10px;
+            /*
+                1 valor - muda todos.
+                
+                2 valores - o 1° muda os de cima e baixo e o 2° muda os lados.
+
+                3 valores - o 1° muda em cima, o 2° muda os lados e o 3° muda em baixo. 
+                
+                4 valores - muda cada lado no sentido horário (cima, direita, baixo, esquerda).
+            */
+
+            margin: 20px 20px 40px 20px;
+
+            outline: 5px dashed salmon;
+        }
+
+        a{
+            border-width: 10px;
+            border-style: dashed;
+            border-color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de caixa box-level</h1>
+    <p>Parágrafos também são exemplos de box-level, mas <a href="">links são exemplos de inline-level</a>, vamos ver como funciona.</p>
+</body>
+</html>

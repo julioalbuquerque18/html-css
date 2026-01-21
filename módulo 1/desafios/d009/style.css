@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(29, 28, 34);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.container{
+    margin: auto;
+    overflow: auto;
+    text-align: center;
+}
+
+.thumbs{
+    margin: auto;
+    overflow: auto;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    width: 1100px;
+}
+
+.thumbs img{
+    width: 300px;
+    height: auto;
+    margin: 5px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    color:rgb(191, 205, 219)
+}
